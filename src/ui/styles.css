@@ -121,6 +121,24 @@ textarea { resize: vertical; }
 .haidou-header h4, .dtodo-heading h3 { margin: 2px 0 0; font-size: 16px; }
 .haidou-header > a { font-size: 12px; white-space: nowrap; }
 .haidou-caption, .haidou-footnote, .dtodo-hint { margin: 6px 0 10px; color: #797468; font-size: 11px; line-height: 1.55; }
+.trio-advisor { margin: 12px 0; padding: 12px; border: 1px solid #e8dfcd; border-radius: 8px; background: #faf7f0; }
+.trio-advisor-heading { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+.trio-advisor-heading h5 { margin: 0; color: #494438; font-size: 13px; }
+.trio-advisor-heading p { margin: 4px 0 0; color: #797468; font-size: 11px; line-height: 1.5; }
+.trio-advisor-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+.trio-advisor-fields fieldset { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; min-width: 0; margin: 0; padding: 8px; border: 1px solid #e8e1d5; border-radius: 6px; }
+.trio-advisor-fields legend { padding: 0 4px; color: #716b5e; font-size: 10px; font-weight: 650; }
+.trio-advisor-fields label { display: grid; min-width: 0; gap: 3px; color: #837d71; font-size: 10px; }
+.trio-advisor-fields input { min-width: 0; padding: 7px 8px; font-size: 11px; }
+.trio-choice-results { display: grid; gap: 6px; margin-top: 9px; }
+.trio-choice-card { display: flex; min-width: 0; align-items: center; gap: 8px; padding: 7px 8px; border: 1px solid #e8e1d5; border-radius: 6px; background: #fffefa; }
+.trio-choice-card .data-icon { width: 29px; height: 29px; flex-basis: 29px; }
+.trio-choice-copy { display: grid; min-width: 0; gap: 3px; }
+.trio-choice-copy strong { overflow-wrap: anywhere; font-size: 11px; }
+.trio-choice-copy span, .trio-advisor-note { color: #797468; font-size: 10px; line-height: 1.5; }
+.trio-choice-sort { margin: 0 0 2px; color: #777165; font-size: 10px; line-height: 1.45; }
+.trio-validation-warning { margin: 7px 0 0; color: #98564a; font-size: 10px; line-height: 1.45; }
+.trio-advisor-note { margin: 8px 0 0; }
 .haidou-tier-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
 .haidou-tier { min-width: 0; padding: 8px; border: 1px solid #ebe5d9; border-radius: 7px; background: #fbf9f4; }
 .haidou-tier h5 { margin: 0 0 5px; padding: 5px 7px; border-radius: 5px; color: #51432a; background: #eee8dc; font-size: 12px; }
@@ -175,6 +193,7 @@ textarea { resize: vertical; }
   .data-tab-panel { padding: 8px; }
   .data-tab-panel .structured-advice { padding: 8px; }
   .recommendation-grid, .item-set-grid { grid-template-columns: 1fr; }
+  .trio-advisor-fields { grid-template-columns: 1fr; }
   .haidou-tier-grid { grid-template-columns: 1fr; }
   .haidou-trio { grid-template-columns: 1fr; }
   .trio-stats { justify-content: flex-start; }
@@ -185,6 +204,7 @@ textarea { resize: vertical; }
   .panel { padding: 15px 12px; }
   .comparison-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stat-primary { grid-column: 1 / -1; }
+  .trio-advisor-fields fieldset { grid-template-columns: 1fr; }
   .action-row { align-items: stretch; flex-direction: column; }
   .action-row .primary-button { width: 100%; }
 }
