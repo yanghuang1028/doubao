@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import type { AskResponse, AugmentRecommendation, CompareResponse, HaidouHeroData, HeroAdviceData, HeroChoice, HeroEvidence, ModelListResponse, RecommendedItemSet } from "../types";
 import { DataIcon } from "./DataIcon";
-import { TrioChoiceAdvisor } from "./TrioChoiceAdvisor";
 
 /** 以 React 文本节点渲染有限的 Markdown 子集，不把模型内容当 HTML 执行。 */
 function InlineMarkdown({ text }: { text: string }) {
@@ -124,7 +123,6 @@ function HaidouTable({ data, loading, error }: { data: HaidouHeroData | null; lo
     <div className="haidou-panel">
       <header className="haidou-header"><div><p className="eyebrow">HAIDOU PRO · {data.version ?? "当前页面"}</p><h4>强化表格</h4></div><a href={data.source} target="_blank" rel="noreferrer">查看原始数据 ↗</a></header>
       <p className="haidou-caption">数字为该英雄下排名与登场率；此表不代表伤害量或胜率。</p>
-      <TrioChoiceAdvisor data={data} />
       <div className="haidou-tier-grid">
         {data.tiers.map((group) => (
           <section className="haidou-tier" key={group.rarity}>
